@@ -6,6 +6,10 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		81442BE92EDDDAFC00E1E1D0 /* Alamofire in Frameworks */ = {isa = PBXBuildFile; productRef = 81442BE82EDDDAFC00E1E1D0 /* Alamofire */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		8124D1A42EDDD074000EE43B /* Evolve.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Evolve.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
@@ -23,6 +27,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				81442BE92EDDDAFC00E1E1D0 /* Alamofire in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -65,6 +70,7 @@
 			);
 			name = Evolve;
 			packageProductDependencies = (
+				81442BE82EDDDAFC00E1E1D0 /* Alamofire */,
 			);
 			productName = Evolve;
 			productReference = 8124D1A42EDDD074000EE43B /* Evolve.app */;
@@ -94,6 +100,9 @@
 			);
 			mainGroup = 8124D19B2EDDD074000EE43B;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				81442BE72EDDDAFC00E1E1D0 /* XCRemoteSwiftPackageReference "Alamofire" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 8124D1A52EDDD074000EE43B /* Products */;
 			projectDirPath = "";
@@ -338,6 +347,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		81442BE72EDDDAFC00E1E1D0 /* XCRemoteSwiftPackageReference "Alamofire" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/Alamofire/Alamofire";
+			requirement = {
+				kind = exactVersion;
+				version = 5.10.2;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		81442BE82EDDDAFC00E1E1D0 /* Alamofire */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 81442BE72EDDDAFC00E1E1D0 /* XCRemoteSwiftPackageReference "Alamofire" */;
+			productName = Alamofire;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 8124D19C2EDDD074000EE43B /* Project object */;
 }
